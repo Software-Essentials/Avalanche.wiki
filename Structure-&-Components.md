@@ -8,9 +8,11 @@ The App folder has a total of 8 subfolders. Each of them has its own purpose and
 * **/app/localisations** - *For your different Locale*
 * **/app/public** - *Static folder. This is where you leave your assets since it will be directly accessible from your browser.*
 * **/app/routes** - *routes defined in JSON files*
-* **/app/templates** - *HBS templates*
+* **/app/templates** - *Templates*
+* **/app/templates/layouts** - *Layouts*
+* **/app/templates/emails** - *Emails*
+* **/app/templates/partials** - *Partials*
 * **/app/views** - *ViewControllers*
-* **/core** - *Framework files are stored here, you don't have any business in here but feel free to look around*
 
 # Components
 
@@ -125,6 +127,7 @@ Route files are to be stored in the *app/routes/* folder. You can have as many R
 ## Template
 
 A Template holds the HTML of a page or email that needs to be used multiple times.
+There are several different variants of templates. There are layouts, partials, emails. They each have their own folders. Everything else simply goes in the *app/templates/* folder
 
 A Template is represented as a .hbs file. (For example: *advancedTable.hbs* or *default.layout.hbs*)
 Template files are to be stored in the *app/templates/* folder. You can have as many Template files as you want.
