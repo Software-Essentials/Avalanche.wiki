@@ -78,5 +78,21 @@ Route files are to be stored in the *app/routes/* folder. You can have as many R
 
 A Template holds the HTML of a page or email that needs to be used multiple times.
 
-A Template is represented as a .hbs file. (For example: *default.json*)
+*nl_NL.json*
+```
+{
+    "Welcome": "Welkom",
+    "Welcome to the home page!": "Welkom op de hoofd pagina!",
+    "Return to menu": "Terug naar menu",
+    "Cancel": "Annuleren",
+    "Save": "Opslaan",
+    "Edit": "Wijzigen",
+    "Yes": "Ja",
+    "yes": "ja",
+    "No": "Nee",
+    "no": "nee"
+}
+```
+
+A Template is represented as a .hbs file. (For example: *advancedTable.hbs* or *default.layout.hbs*)
 Template files are to be stored in the *app/templates/* folder. You can have as many Template files as you want.
