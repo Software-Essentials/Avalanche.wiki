@@ -7,52 +7,70 @@ In the documentation below we will be using `avalanche` as the standard.
 
 ## Initialise
 
-`$ avalanche init [example name]`
+```
+$ avalanche init [example name]
+```
 
 This command builds the skeleton structure of your codebase. If you specify an example; the project will be initialised with example files.
 
 
 ## Run
 
-`$ avalanche run [environment name] [-reload]`
+```
+$ avalanche run [environment name] [-reload]
+```
 
 This command runs your app. If you specify an environment, it will use that environment. If you don't specify an environment the application will run with the preferred environment.
 
 
 ## Update
 
-`$ avalanche update`
+```
+$ avalanche update
+```
 
 This command updates the framework.
 
 
 ## Reload
 
-`$ avalanche reload`
+```
+$ avalanche reload
+```
 
 This command reloads clears the cache and reinstalled the modules.
 
 
 ## Make
 
-`$ avalanche make view <name>`
+```
+$ avalanche make view <name>
+```
 
-`$ avalanche make controller <name>`
+```
+$ avalanche make controller <name>
+```
 
-`$ avalanche make environment <name>`
+```
+$ avalanche make environment <name>
+```
 
 This command adds a component to your project.
 
 
 ## Add partials
 
-`$ avalanche install [authentication|frontend|backend|api]`
+```
+$ avalanche install [authentication|frontend|backend|api]
+```
 
 This command adds files to your codebase.
 
 
 ## Version
 
-`$ avalanche -version`
+```
+$ avalanche -version
+```
 
 Prints the version to the terminal.
