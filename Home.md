@@ -8,12 +8,12 @@ It helps to bring structure to your project.
 
 A step by step guide how to get a development environment up and running
 
-# Prerequisites
+### Prerequisites
  
 Install [NodeJS](https://nodejs.org/en/) from their [website](https://nodejs.org/en/)
 
 
-# NPM Install
+### NPM Install
 
 **1. Initialize Avalanche.**
 ```
