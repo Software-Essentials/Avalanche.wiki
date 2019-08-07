@@ -39,12 +39,59 @@ ViewController files are to be stored in the *app/views/* folder. You can have a
 
 In the Environment you can define things such as database connections, email accounts, permissions, port number, etc.
 
+*development.json*
+```{
+  "title": "My App",
+  "domain": "localhost",
+  "host": "127.0.0.1",
+  "port": 80,
+  "isUsingSSL": false,
+  "useWebSockets": false,
+  "useMiddleware": true,
+  "useEmail": false,
+  "logHTTPRequestsToConsole": true,
+  "database": {
+    "host": "localhost",
+    "user": "root",
+    "password": "password",
+    "database": "my_database"
+  },
+  "email": {
+    "noreply": {
+      "name": "MyApp",
+      "host": "mail.example.com",
+      "port": 587,
+      "auth": {
+        "user": "noreply@example.com",
+        "pass": "password"
+      }
+    }
+  }
+}
+```
+
 The Environment is represented as a .json file. (For example: *development.json* or *production.json*)
 Environment files are to be stored in the *app/environments/* folder. You can have as many Environment files as you want. (Note: You will have to specify a preference)
 
 ## Localisation
 
 A Localisation is for specifying different languages.
+
+*nl_NL.json*
+```
+{
+    "Welcome": "Welkom",
+    "Welcome to the home page!": "Welkom op de hoofd pagina!",
+    "Return to menu": "Terug naar menu",
+    "Cancel": "Annuleren",
+    "Save": "Opslaan",
+    "Edit": "Wijzigen",
+    "Yes": "Ja",
+    "yes": "ja",
+    "No": "Nee",
+    "no": "nee"
+}
+```
 
 A Localisation is represented as a .json file. (For example: *en_US.json*, *en_GB.json* or, *nl_NL.json*)
 Localisation files are to be stored in the *app/localisations/* folder. You can have as many Localisation files as you want.
@@ -77,22 +124,6 @@ Route files are to be stored in the *app/routes/* folder. You can have as many R
 ## Template
 
 A Template holds the HTML of a page or email that needs to be used multiple times.
-
-*nl_NL.json*
-```
-{
-    "Welcome": "Welkom",
-    "Welcome to the home page!": "Welkom op de hoofd pagina!",
-    "Return to menu": "Terug naar menu",
-    "Cancel": "Annuleren",
-    "Save": "Opslaan",
-    "Edit": "Wijzigen",
-    "Yes": "Ja",
-    "yes": "ja",
-    "No": "Nee",
-    "no": "nee"
-}
-```
 
 A Template is represented as a .hbs file. (For example: *advancedTable.hbs* or *default.layout.hbs*)
 Template files are to be stored in the *app/templates/* folder. You can have as many Template files as you want.
