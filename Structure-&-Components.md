@@ -30,6 +30,7 @@ In a Controller you can write methods that define what happens after a request i
 A Controller is represented as a .js file. (For example: *AuthenticationController.js* or *PostController.js*)
 Controller files are to be stored in the *app/controllers/* folder. You can have as many Controller files as you want.
 
+
 ## ViewController
 
 A ViewController is very similar to a controller, but it used specifically for serving webpages rather than handling general requests.
@@ -37,11 +38,12 @@ A ViewController is very similar to a controller, but it used specifically for s
 A ViewController is represented as a .js file. (For example: *LoginViewController.js* or *HomeViewController.js*)
 ViewController files are to be stored in the *app/views/* folder. You can have as many ViewController files as you want.
 
+
 ## Environment
 
 In the Environment you can define things such as database connections, email accounts, permissions, port number, etc.
 
-*development.json*
+*development.environment.json*
 ```
 {
   "title": "My App",
@@ -73,8 +75,9 @@ In the Environment you can define things such as database connections, email acc
 }
 ```
 
-The Environment is represented as a .json file. (For example: *development.json* or *production.json*)
+The Environment is represented as a .environment.json file. (For example: *development.environment.json* or *production.environment.json*)
 Environment files are to be stored in the *app/environments/* folder. You can have as many Environment files as you want. (Note: You will have to specify a preference)
+
 
 ## Localisation
 
@@ -98,6 +101,7 @@ A Localisation is for specifying different languages.
 
 A Localisation is represented as a .json file. (For example: *en_US.json*, *en_GB.json* or, *nl_NL.json*)
 Localisation files are to be stored in the *app/localisations/* folder. You can have as many Localisation files as you want.
+
 
 ## Route
 
@@ -123,6 +127,7 @@ A Route defines all the different http paths of your application.
 
 All your routes are defined in a Route file which is represented as a .json file. (For example: *authentication.json*)
 Route files are to be stored in the *app/routes/* folder. You can have as many Route files as you want.
+
 
 ## Template
 
