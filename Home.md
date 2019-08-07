@@ -16,12 +16,12 @@ Install [NodeJS](https://nodejs.org/en/) from their [website](https://nodejs.org
 
 **1. Initialize Avalanche.**
 ```
-avalanche init
+$ avalanche init
 ```
 
 **2. Run your local webserver.**
 ```
-avalanche run
+$ avalanche run
 ```
 
 **3. Navigate to [localhost](http://localhost).**
