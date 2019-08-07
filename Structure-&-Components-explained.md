@@ -40,7 +40,8 @@ ViewController files are to be stored in the *app/views/* folder. You can have a
 In the Environment you can define things such as database connections, email accounts, permissions, port number, etc.
 
 *development.json*
-```{
+```
+{
   "title": "My App",
   "domain": "localhost",
   "host": "127.0.0.1",
