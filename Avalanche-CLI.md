@@ -1,6 +1,5 @@
 
 
-
 # Initialise
 
 `avalanche init [example name]`
@@ -10,7 +9,7 @@ This command builds the skeleton structure of your codebase. If you specify an e
 
 # Run
 
-`avalanche run [environment name]`
+`avalanche run [environment name] [-reload]`
 
 This command runs your app. If you specify an environment, it will use that environment. If you don't specify an environment the application will run with the preferred environment.
 
@@ -22,8 +21,31 @@ This command runs your app. If you specify an environment, it will use that envi
 This command updates the framework.
 
 
+# Reload
+
+`avalanche reload`
+
+This command reloads clears the cache and reinstalled the modules.
+
+
+# Make
+
+`avalanche make view <name>`
+`avalanche make controller <name>`
+`avalanche make environment <name>`
+
+This command adds a component to your project.
+
+
 # Add partials
 
 `avalanche install [authentication|frontend|backend|api]`
 
 This command adds files to your codebase.
+
+
+# Version
+
+`avalanche -version`
+
+Prints the version to the terminal.
