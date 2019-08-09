@@ -4,5 +4,5 @@ avalanche init example2
 ```
 
 ### List of examples:
-* *example1*
-* *example2*
+* `example1` *Basic project setup.*
+* `example2` *Basic use of a Database.*
