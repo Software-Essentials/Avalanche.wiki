@@ -32,16 +32,27 @@ $ avalanche update
 This command updates the framework.
 
 
-## Reload
+## Fix
 
 ```
-$ avalanche reload
+$ avalanche fix
 ```
 
-This command reloads clears the cache and reinstalled the modules.
+This command clears the cache and restores the project structure. By default it will not alter any of your existing work.
+
+
+## Version
+
+```
+$ avalanche version
+```
+
+Prints the version to the terminal.
 
 
 ## Make
+
+**BETA FEATURE**
 
 ```
 $ avalanche make view <name>
@@ -60,17 +71,10 @@ This command adds a component to your project.
 
 ## Add partials
 
+**BETA FEATURE**
+
 ```
 $ avalanche install [authentication|frontend|backend|api]
 ```
 
 This command adds files to your codebase.
-
-
-## Version
-
-```
-$ avalanche -version
-```
-
-Prints the version to the terminal.
