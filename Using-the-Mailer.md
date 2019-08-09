@@ -29,6 +29,6 @@ const context = {
   opening: "Hello there!",
   message: "I will appear in the email template."
 };
-new Mailer().sendMail("recipient@example.com", "Welcome to RadioGo", "myEmailTemplate", context, (success) => {
+new Mailer().sendMail("recipient@example.com", "An email from example.com", "myEmailTemplate", context, (success) => {
 });
 ```
