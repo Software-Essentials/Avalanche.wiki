@@ -14,22 +14,27 @@ Install [NodeJS](https://nodejs.org/en/) from their [website](https://nodejs.org
 
 ## Installation
 
-**1. Initialize project.**
+**1. Install Avalanche globally.**
+This allows the CLI to work with a global perspective.
+It also prevents issues while updating Avalanche in the future.
 ```
-npm init
-```
-
-**2. Install Avalanche.**
-```
-npm install avacore
+npm install avacore -g
 ```
 
-**3. Link the Avalanche CLI.**
+**2. Link the Avalanche CLI.**
+This allows the "*avalanche*" and "*ava*" command to be used.
 ```
 npm link avacore
 ```
 
+**3. Install Avalanche in your NPM project.**
+This allows you to access the Avalanche Core Library
+```
+npm install avacore
+```
+
 **4. Initialize Avalanche.**
+This sets up your Avalanche project.
 ```
 avalanche init
 ```
