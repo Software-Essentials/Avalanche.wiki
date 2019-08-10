@@ -21,12 +21,16 @@ npm init
 
 **2. Install Avalanche.**
 ```
-npm install avalanche
+npm install avacore
 ```
 
 **3. Initialize Avalanche.**
 ```
 avalanche init
+```
+or to load the example project.
+```
+avalanche init example1
 ```
 
 **4. Run your local webserver.**
