@@ -50,9 +50,4 @@ avalanche run
 
 **6. Navigate to [localhost](http://localhost).**
 
-Done! For more info, browse the Avalanche wiki on GitHub.
-
-
-## Authors
-
-* **Lawrence Bensaid** - [SoftwareEssentials](https://bitbucket.org/Software-Essentials/)
+Done! For more info, browse the [Avalanche wiki on GitHub](https://github.com/noriacorp/Avalanche/wiki).
