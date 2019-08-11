@@ -1,3 +1,5 @@
+## `class AVAMailer`
+
 Email templates should be created in `/app/templates/emails`.
 
 Before you start, don't forget to `require()` the `AVAMailer` into each file you will be using it in.
