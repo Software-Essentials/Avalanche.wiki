@@ -1,4 +1,4 @@
-# `class AVAStorage`
+## `class AVAStorage`
 
 Can be used to store large or structured files.
 
