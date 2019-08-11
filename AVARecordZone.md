@@ -1,4 +1,4 @@
-# `class AVARecordZone`
+## `class AVARecordZone`
 
 This class is a record controller. It is a collection of a list of records, or a nested hash. the `AVARecordZone` is stored in and managed by the [`AVAStorage`](https://github.com/noriacorp/Avalanche/wiki/AVAStorage) class.
 
