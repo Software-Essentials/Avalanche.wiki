@@ -1,17 +1,15 @@
 These are the Classes currently available in the Avalanche Core Library:
 
-**Supporting:**
-* `Localisation` Class
-* `Notification` Class
-* `Environment` Class
-* [`Mailer`](https://github.com/noriacorp/Avalanche/wiki/Using-the-Mailer) Class
+**Classes part of `AVAFoundation`:**
+* `AVALocalisation` Class
+* `AVANotification` Class
+* `AVAEnvironment` Class
+* [`AVAMailer`](https://github.com/noriacorp/Avalanche/wiki/Using-the-Mailer) Class
+* `AVAViewController` Class
+* `AVAController` Class
+* `AVAMiddleware` Class
+* `AVAModel` Class
 
-**Components:**
-* `ViewController` Class
-* `Controller` Class
-* `Middleware` Class
-* `Model` Class
-
-**Function sets:**
-* `Util` Set
-* `CLI` Set
+**Function hashes:**
+* `Util` Hash
+* `CLI` Hash
