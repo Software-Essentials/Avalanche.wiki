@@ -4,6 +4,10 @@ These are the Classes currently available in the Avalanche Core Library:
 * `AVALocalisation` Class
 * `AVANotification` Class
 * `AVAEnvironment` Class
+* `AVAError` Class
+* `AVAStorage` Class
+* `AVARecordZone` Class
+* `AVARecordZoneType` Enumeration
 * [`AVAMailer`](https://github.com/noriacorp/Avalanche/wiki/Using-the-Mailer) Class
 * `AVAViewController` Class
 * `AVAController` Class
