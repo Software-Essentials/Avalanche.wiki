@@ -4,5 +4,5 @@ avalanche init example2
 ```
 
 ### List of examples:
-* `example1` *Basic project setup.*
+* `example1` *Basic API project making use of the [`AVAStorage`](https://github.com/noriacorp/Avalanche/wiki/AVAStorage).*
 * `example2` *Basic use of a Database.*
