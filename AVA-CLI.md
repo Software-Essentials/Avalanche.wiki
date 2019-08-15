@@ -8,7 +8,7 @@ In the documentation below we will be using `avalanche` as the standard.
 ## Initialise
 
 ```
-$ avalanche init [example name]
+$ avalanche init [boilerplate name]
 ```
 
 This command builds the skeleton structure of your codebase. If you specify an example; the project will be initialised with example files.
@@ -17,28 +17,61 @@ This command builds the skeleton structure of your codebase. If you specify an e
 ## Run
 
 ```
-$ avalanche run [environment name] [-reload]
+$ avalanche run [environment name]
 ```
 
 This command runs your app. If you specify an environment, it will use that environment. If you don't specify an environment the application will run with the preferred environment.
 
 
-## Update
+## Migrate
 
 ```
-$ avalanche update
+$ avalanche migrate
+```
+This will scan your existing models. Based on that information it will build your database and storage structures.
+
+
+## Seed
+
+```
+$ avalanche seed
+```
+This will seed your databases and storages with records in your seed files.
+
+
+## Make
+
+```
+$ avalanche make
+```
+This command adds a component to your project.
+If you don't specify a component after 'make' you will be prompted to choose a component (view, model or controller).
+
+```
+$ avalanche make view <name>
+```
+```
+$ avalanche make controller <name>
+```
+```
+$ avalanche make environment <name>
 ```
 
-This command updates the framework.
 
-
-## Fix
+## Routes
 
 ```
-$ avalanche fix
+$ avalanche routes
 ```
+Shows you all the routes in your project.
 
-This command clears the cache and restores the project structure. By default it will not alter any of your existing work.
+
+## Info
+
+```
+$ avalanche info
+```
+Displays information about your project.
 
 
 ## Version
@@ -46,35 +79,4 @@ This command clears the cache and restores the project structure. By default it 
 ```
 $ avalanche version
 ```
-
 Prints the version to the terminal.
-
-
-## Make
-
-**BETA FEATURE**
-
-```
-$ avalanche make view <name>
-```
-
-```
-$ avalanche make controller <name>
-```
-
-```
-$ avalanche make environment <name>
-```
-
-This command adds a component to your project.
-
-
-## Add partials
-
-**BETA FEATURE**
-
-```
-$ avalanche install [authentication|frontend|backend|api]
-```
-
-This command adds files to your codebase.
