@@ -1,3 +1,7 @@
+# Essential
+
+* [Avalanche CLI](https://github.com/noriasoft/Avalanche/wiki/AVA-CLI)
+
 # AVAFoundation
 
 * [`AVAMailer`](https://github.com/noriacorp/Avalanche/wiki/AVAMailer)
@@ -9,3 +13,7 @@
 
 * [Using a Database](https://github.com/noriacorp/Avalanche/wiki/Using-a-Database)
 * [Using examples](https://github.com/noriacorp/Avalanche/wiki/Using-examples)
+
+# Troubleshooting
+
+* [Troubleshooting](https://github.com/noriasoft/Avalanche/wiki/Troubleshooting)
