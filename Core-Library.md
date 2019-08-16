@@ -13,7 +13,4 @@ These are the Classes currently available in the Avalanche Core Library:
 * `AVAController` Class
 * `AVAMiddleware` Class
 * `AVAModel` Class
-
-**Function hashes:**
-* `Util` Hash
-* `CLI` Hash
+* `AVADatabase` Class
