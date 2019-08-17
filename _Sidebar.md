@@ -1,6 +1,7 @@
 # Essential
 
 * [Avalanche CLI](https://github.com/noriasoft/Avalanche/wiki/AVA-CLI)
+* [Roadmap](https://github.com/noriasoft/Avalanche/wiki/Roadmap)
 
 # AVAFoundation
 
