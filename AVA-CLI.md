@@ -47,16 +47,6 @@ $ avalanche make
 This command adds a component to your project.
 If you don't specify a component after 'make' you will be prompted to choose a component (view, model or controller).
 
-```
-$ avalanche make view <name>
-```
-```
-$ avalanche make controller <name>
-```
-```
-$ avalanche make environment <name>
-```
-
 
 ## Routes
 
@@ -80,3 +70,11 @@ Displays information about your project.
 $ avalanche version
 ```
 Prints the version to the terminal.
+
+
+## Help
+
+```
+$ avalanche help
+```
+Prints the help page to the terminal.
