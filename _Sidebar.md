@@ -6,6 +6,7 @@
 # AVAFoundation
 
 * [`AVAMailer`](https://github.com/noriacorp/Avalanche/wiki/AVAMailer)
+* [`AVAModel`](https://github.com/noriacorp/Avalanche/wiki/AVAModel)
 * [`AVAEnvironment`](https://github.com/noriacorp/Avalanche/wiki/AVAEnvironment)
 * [`AVAStorage`](https://github.com/noriacorp/Avalanche/wiki/AVAStorage)
 * [`AVARecordZone`](https://github.com/noriacorp/Avalanche/wiki/AVARecordZone)
