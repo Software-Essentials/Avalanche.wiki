@@ -8,6 +8,7 @@
   - [x] **Database seeder** - *Seeds data in the database*
   - [x] **Storage seeder** - *Seeds data in the storage.*
 - [x] **Storage model interface** - *Retrieve data from storage using the model.*
+- [x] **Database model interface** - *Easily retrieve data from database using the model.*
 - [x] **File watcher** - *Automatically restart application based on changes in your project.*
 - [x] **Models** - *All your models in one place.*
 - [x] **Request logger** - *Logs HTTP requests in a .log file and in the terminal.*
@@ -27,7 +28,7 @@
 - [x] **Express kernel** - *Manages all your Express business based on your configuration.*- [ ] 
 
 ### In the works
-- [ ] **Database model interface** - *Easily retrieve data from database using the model.*
+- [ ] **Better and more boilerplates** - *WebApp, Authentication, API, Database.*
 
 ### Planned
 - [ ] **EJS support** - *Ability to use EJS as a template engine.*
