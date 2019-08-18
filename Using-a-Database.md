@@ -12,11 +12,30 @@ Using Databases is very easy. The `database` is accessible from anywhere because
 }
 ```
 
-**Prepare your request.**
+**Fetch data with the model.**
+in this example we assume you have already created a model named "Post" in your models folder.
+```
+const Post = require("app/models/Post.js");
+
+const onSuccess = ({results}) => {
+  console.log("Results from model: ", results);
+}
+const onFailure = ({error}) => {
+  console.log("Failed to fetch: ", error.message);
+}
+Post.all({onSuccess, onFailure});
+```
+
+**Manually query the database.**
 ```
 const query = "SELECT * FROM Post WHERE user_id = ?";
 const parameters = [userID];
-global.database.query(query, params, (error, rows, fields) => {
+global.database.query(query, params, (error, results, fields) => {
+  if (error) {
+    console.log("Failed to fetch: ", error.message);
+  } else {
+    console.log("Results from query: ", results);
+  }
 });
 ```
 
