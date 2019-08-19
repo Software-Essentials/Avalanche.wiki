@@ -15,7 +15,7 @@
 # Tutorials
 
 * [Using a Database](https://github.com/noriacorp/Avalanche/wiki/Using-a-Database)
-* [Using examples](https://github.com/noriacorp/Avalanche/wiki/Using-examples)
+* [Using a boilerplate](https://github.com/noriacorp/Avalanche/wiki/Using-a-boilerplate)
 
 # Troubleshooting
 
