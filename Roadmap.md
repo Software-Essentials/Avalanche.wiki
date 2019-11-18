@@ -1,10 +1,18 @@
 # Roadmap
 
 ### Implemented
-- [x] **Migrator**
+- [x] **ES6 Module loader** - *Allows for the use of cleaner syntax*
+- [x] **Controller input validation**
+- [x] **Upgrade command** - *Upgrades your project to the latest version*
+- [x] **Update command** - *Updates the Avalanche CLI to the latest version*
+- [x] **Better and more boilerplates** - *WebApp, Authentication, API, Database.*
+- [x] **CSRF Security** - *Sends an form authentication token to the webfront*
+- [x] **Localisations** - *Ability to translate anything in your project*
+- [x] **Webpage restarter** - *Automatically reload webpage when file changes are detected.*
+- [x] **ACMigrator**
   - [x] **Database migrations** - *Migrates to database based on your existing models.*
   - [x] **Storage migrations** - *Migrates to storage based on your existing models.*
-- [x] **Seeder**
+- [x] **ACSeeder**
   - [x] **Database seeder** - *Seeds data in the database*
   - [x] **Storage seeder** - *Seeds data in the storage.*
 - [x] **Storage model interface** - *Retrieve data from storage using the model.*
@@ -28,17 +36,12 @@
 - [x] **Express kernel** - *Manages all your Express business based on your configuration.*- [ ] 
 
 ### In the works
-- [ ] **Better and more boilerplates** - *WebApp, Authentication, API, Database.*
+-
 
 ### Planned
 - [ ] **EJS support** - *Ability to use EJS as a template engine.*
-- [ ] **Localisations** - *Ability to translate anything in your project*
-- [ ] **CSRF Security**
 - [ ] **Unit tests** - *Ability test your component classes.*
 - [ ] **Endpoint tests** - *Ability test your routes.*
-- [ ] **Update command**
 - [ ] **Environment configurator**
 - [ ] **Automated testing**
-- [ ] **Controller input validation**
-- [ ] **Webpage restarted** - *Automatically reload webpage when file changes are detected.*
 - [ ] **Easy management of WebSockets**
