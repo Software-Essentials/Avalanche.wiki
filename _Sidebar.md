@@ -1,6 +1,6 @@
 # Essential
 
-* [Avalanche CLI](https://github.com/noriasoft/Avalanche/wiki/AVA-CLI)
+* [Avalanche CLI](https://github.com/noriasoft/Avalanche/wiki/Avalanche-CLI)
 * [Roadmap](https://github.com/noriasoft/Avalanche/wiki/Roadmap)
 
 # AVAFoundation
@@ -14,9 +14,14 @@
 
 # Tutorials
 
+* [Project setup (YouTube)](https://www.youtube.com/watch?v=c7-wttwkv7I)
 * [Using a Database](https://github.com/noriacorp/Avalanche/wiki/Using-a-Database)
 * [Using a boilerplate](https://github.com/noriacorp/Avalanche/wiki/Using-a-boilerplate)
 
 # Troubleshooting
 
 * [Troubleshooting](https://github.com/noriasoft/Avalanche/wiki/Troubleshooting)
+
+# Development
+
+* [Trello board](https://trello.com/b/EPJJJbYH/avalanche)
