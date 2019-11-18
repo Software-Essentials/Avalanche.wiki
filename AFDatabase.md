@@ -1,4 +1,4 @@
-## `class AVADatabase`
+## `class AFDatabase`
 
 Can be used to communicate with your database.
 
