@@ -1,8 +1,8 @@
-## `class AVAMailer`
+## `class AFMailer`
 
 Email templates should be created in `/app/templates/emails`.
 
-Before you start, don't forget to `require()` the `AVAMailer` into each file you will be using it in.
+Before you start, don't forget to `require()` the `AFMailer` into each file you will be using it in.
 
 You could name your template `myEmailTemplate.hbs` for example.
 And it could look something like this for example:
@@ -31,6 +31,6 @@ const context = {
   opening: "Hello there!",
   message: "I will appear in the email template."
 };
-new AVAMailer().sendMail("recipient@example.com", "An email from example.com", "myEmailTemplate", context, (success) => {
+new AFMailer().sendMail("recipient@example.com", "An email from example.com", "myEmailTemplate", context, (success) => {
 });
 ```
