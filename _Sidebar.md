@@ -5,12 +5,12 @@
 
 # AVAFoundation
 
-* [`AVADatabase`](https://github.com/noriacorp/Avalanche/wiki/AVADatabase)
-* [`AVAEnvironment`](https://github.com/noriacorp/Avalanche/wiki/AVAEnvironment)
-* [`AVAMailer`](https://github.com/noriacorp/Avalanche/wiki/AVAMailer)
-* [`AVAModel`](https://github.com/noriacorp/Avalanche/wiki/AVAModel)
-* [`AVARecordZone`](https://github.com/noriacorp/Avalanche/wiki/AVARecordZone)
-* [`AVAStorage`](https://github.com/noriacorp/Avalanche/wiki/AVAStorage)
+* [`AFDatabase`](https://github.com/noriacorp/Avalanche/wiki/AFDatabase)
+* [`AFEnvironment`](https://github.com/noriacorp/Avalanche/wiki/AFEnvironment)
+* [`AFMailer`](https://github.com/noriacorp/Avalanche/wiki/AFMailer)
+* [`AFModel`](https://github.com/noriacorp/Avalanche/wiki/AFModel)
+* [`AFRecordZone`](https://github.com/noriacorp/Avalanche/wiki/AFRecordZone)
+* [`AFStorage`](https://github.com/noriacorp/Avalanche/wiki/AFStorage)
 
 # Tutorials
 
