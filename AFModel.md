@@ -1,20 +1,20 @@
-## `class AVAModel`
+## `class AFModel`
 
 The model allows you to interface easily with the Database or Storage.
 
 **Example:**
 app/models/Post.js
 ```
-const { AVAModel } = require("avacore");
+import { AFModel } from "avacore";
 
 
 /**
  * @description Manages posts.
  */
-class Post extends AVAModel {
+class Post extends AFModel {
 
   /**
-   * @throws AVAError
+   * @throws AFError
    */
   constructor() {
     super();
@@ -63,5 +63,5 @@ class Post extends AVAModel {
 }
 
 
-module.exports = AVAModel.register(Post);
+export default AFModel.register(Post);
 ```
